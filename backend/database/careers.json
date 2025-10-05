@@ -1,0 +1,170 @@
+[
+  {
+    "careerName": "Software Engineer",
+    "skillsRequired": ["Programming", "Software Design", "Algorithms", "Data Structures", "Testing"],
+    "description": "Designs, builds, tests, and maintains software applications across platforms.",
+    "educationPath": "Bachelor's in Computer Science or related field",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Data Scientist",
+    "skillsRequired": ["Python", "Statistics", "Machine Learning", "Data Analysis", "SQL"],
+    "description": "Analyzes complex data to derive insights and build predictive models.",
+    "educationPath": "Master's in Data Science/Statistics or related",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "UX/UI Designer",
+    "skillsRequired": ["User Research", "Wireframing", "Prototyping", "Visual Design", "Interaction Design"],
+    "description": "Creates intuitive user experiences and interfaces for digital products.",
+    "educationPath": "Bachelor's in Design/HCI or related",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Product Manager",
+    "skillsRequired": ["Roadmapping", "Prioritization", "Communication", "Strategy", "User Empathy"],
+    "description": "Leads product development from concept to launch aligning with business goals.",
+    "educationPath": "Bachelor's; MBA optional",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Cybersecurity Analyst",
+    "skillsRequired": ["Network Security", "Threat Analysis", "Risk Assessment", "Incident Response", "Compliance"],
+    "description": "Protects systems and networks from cyber threats and vulnerabilities.",
+    "educationPath": "Bachelor's in Cybersecurity/IT",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Cloud Engineer",
+    "skillsRequired": ["Cloud Architecture", "DevOps", "Scripting", "Networking", "Security"],
+    "description": "Designs and manages cloud infrastructure and services.",
+    "educationPath": "Bachelor's in CS/IT; Cloud certifications",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Data Engineer",
+    "skillsRequired": ["ETL", "Data Modeling", "SQL", "Python", "Distributed Systems"],
+    "description": "Builds and maintains data pipelines and warehouses.",
+    "educationPath": "Bachelor's in CS/IT",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "AI/ML Engineer",
+    "skillsRequired": ["Python", "Machine Learning", "Deep Learning", "MLOps", "Model Deployment"],
+    "description": "Builds and deploys machine learning models in production.",
+    "educationPath": "Master's in CS/AI preferred",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Business Analyst",
+    "skillsRequired": ["Requirements Gathering", "Process Modeling", "SQL", "Communication", "Stakeholder Management"],
+    "description": "Bridges business needs and technical teams to deliver value.",
+    "educationPath": "Bachelor's in Business/IT",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Financial Analyst",
+    "skillsRequired": ["Excel", "Financial Modeling", "Accounting", "Valuation", "Reporting"],
+    "description": "Analyzes financial data to support investment or business decisions.",
+    "educationPath": "Bachelor's in Finance/Accounting",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Marketing Specialist",
+    "skillsRequired": ["Content", "SEO", "Analytics", "Campaigns", "Social Media"],
+    "description": "Plans and executes marketing strategies to reach target audiences.",
+    "educationPath": "Bachelor's in Marketing/Communications",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Nurse",
+    "skillsRequired": ["Patient Care", "Clinical Skills", "Communication", "Documentation", "Compassion"],
+    "description": "Provides patient care and supports medical teams in clinical settings.",
+    "educationPath": "Nursing degree and licensure",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Physician Assistant",
+    "skillsRequired": ["Diagnosis", "Clinical Procedures", "Patient Education", "Medical Knowledge", "Teamwork"],
+    "description": "Practices medicine under physician supervision; conducts exams and treatment.",
+    "educationPath": "Master's PA program; certification",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Biotech Researcher",
+    "skillsRequired": ["Lab Techniques", "Data Analysis", "Biology", "Experimental Design", "Documentation"],
+    "description": "Conducts laboratory research in biotechnology or life sciences.",
+    "educationPath": "Master's/PhD in Biology/Biotech",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Teacher / Instructor",
+    "skillsRequired": ["Curriculum Planning", "Teaching", "Assessment", "Classroom Management", "Communication"],
+    "description": "Educates students and facilitates learning across subjects.",
+    "educationPath": "Bachelor's in Education; certification",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Mechanical Engineer",
+    "skillsRequired": ["CAD", "Mechanics", "Thermodynamics", "Problem Solving", "Manufacturing"],
+    "description": "Designs mechanical systems and products across industries.",
+    "educationPath": "Bachelor's in Mechanical Engineering",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Civil Engineer",
+    "skillsRequired": ["Structural Design", "Project Management", "AutoCAD", "Surveying", "Construction"],
+    "description": "Plans and oversees infrastructure projects like roads and bridges.",
+    "educationPath": "Bachelor's in Civil Engineering",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Electrical Engineer",
+    "skillsRequired": ["Circuit Design", "Power Systems", "Electronics", "MATLAB", "Control Systems"],
+    "description": "Designs and tests electrical systems and components.",
+    "educationPath": "Bachelor's in Electrical Engineering",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Graphic Designer",
+    "skillsRequired": ["Illustration", "Branding", "Typography", "Layout", "Adobe Suite"],
+    "description": "Creates visual content for branding, marketing, and products.",
+    "educationPath": "Bachelor's in Graphic Design",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Web Developer",
+    "skillsRequired": ["HTML", "CSS", "JavaScript", "Web Performance", "Accessibility"],
+    "description": "Builds and maintains websites and web applications.",
+    "educationPath": "Bachelor's or bootcamp/experience",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "DevOps Engineer",
+    "skillsRequired": ["CI/CD", "Scripting", "Linux", "Containers", "Monitoring"],
+    "description": "Automates software delivery and manages infrastructure.",
+    "educationPath": "Bachelor's in CS/IT",
+    "futureDemand": "High"
+  },
+  {
+    "careerName": "Database Administrator",
+    "skillsRequired": ["SQL", "Backup/Recovery", "Performance Tuning", "Security", "Monitoring"],
+    "description": "Manages and secures databases for performance and reliability.",
+    "educationPath": "Bachelor's in CS/IT",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Digital Marketing Analyst",
+    "skillsRequired": ["Google Analytics", "A/B Testing", "SEO", "Reporting", "Campaign Analysis"],
+    "description": "Analyzes marketing performance and optimizes campaigns.",
+    "educationPath": "Bachelor's in Marketing/Analytics",
+    "futureDemand": "Medium"
+  },
+  {
+    "careerName": "Project Manager",
+    "skillsRequired": ["Planning", "Scheduling", "Risk Management", "Communication", "Budgeting"],
+    "description": "Plans and leads project execution across cross-functional teams.",
+    "educationPath": "Bachelor's; PMP optional",
+    "futureDemand": "High"
+  }
+]

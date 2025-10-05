@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow read access to careers collection (public data)
+    match /careers/{careerId} {
+      allow read: if true;
+      allow write: if false; // Only admin can write
+    }
+    
+    // Allow read/write access to results collection
+    match /results/{resultId} {
+      allow read: if true; // Anyone can read results with the ID
+      allow create: if true; // Anyone can create results
+      allow update, delete: if false; // No updates/deletes
+    }
+  }
+}

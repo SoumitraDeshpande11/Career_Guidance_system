@@ -1,0 +1,56 @@
+[
+  {
+    "id": "software-engineer",
+    "careerName": "Software Engineer",
+    "description": "Design, develop, and maintain software applications and systems. Work with programming languages, frameworks, and tools to create solutions that meet user needs.",
+    "skillsRequired": [
+      "Programming",
+      "Problem Solving",
+      "Software Design",
+      "Debugging",
+      "Version Control",
+      "Algorithms",
+      "Data Structures",
+      "Testing",
+      "API Development"
+    ],
+    "knowledge": [
+      "Computer Science",
+      "Software Development",
+      "Database Systems",
+      "Web Technologies",
+      "Mobile Development",
+      "Cloud Computing"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Continuous Learning",
+      "Team Collaboration"
+    ],
+    "tasks": [
+      "Write clean, efficient code",
+      "Debug and fix software issues",
+      "Design system architecture",
+      "Collaborate with team members",
+      "Test applications"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science, Software Engineering, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$95,000 - $150,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Engineer",
+      "Tech Lead",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Web Developer",
+      "Mobile Developer",
+      "DevOps Engineer",
+      "Data Engineer"
+    ]
+  }
+]

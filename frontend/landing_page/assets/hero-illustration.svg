@@ -1,0 +1,50 @@
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circles -->
+  <circle cx="100" cy="100" r="60" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="400" cy="320" r="80" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="450" cy="80" r="40" fill="rgba(255,255,255,0.08)"/>
+  
+  <!-- Main illustration -->
+  <rect x="150" y="120" width="200" height="160" rx="12" fill="white" opacity="0.95"/>
+  
+  <!-- Career paths visualization -->
+  <circle cx="180" cy="160" r="8" fill="#E9C46A"/>
+  <circle cx="220" cy="160" r="8" fill="#E9C46A"/>
+  <circle cx="260" cy="160" r="8" fill="#E9C46A"/>
+  <circle cx="300" cy="160" r="8" fill="#E9C46A"/>
+  <circle cx="320" cy="160" r="8" fill="#E9C46A"/>
+  
+  <!-- Connecting lines -->
+  <path d="M180 160h140" stroke="#0096C7" stroke-width="2" opacity="0.6"/>
+  <path d="M180 170l20 20m20-20l20 20m20-20l20 20m20-20l20 20" stroke="#0096C7" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Skills representation -->
+  <rect x="160" y="200" width="30" height="6" rx="3" fill="#2A9D8F" opacity="0.8"/>
+  <rect x="200" y="200" width="40" height="6" rx="3" fill="#2A9D8F" opacity="0.8"/>
+  <rect x="250" y="200" width="35" height="6" rx="3" fill="#2A9D8F" opacity="0.8"/>
+  <rect x="295" y="200" width="25" height="6" rx="3" fill="#2A9D8F" opacity="0.8"/>
+  
+  <!-- Interests representation -->
+  <rect x="160" y="220" width="45" height="6" rx="3" fill="#38A763" opacity="0.8"/>
+  <rect x="215" y="220" width="30" height="6" rx="3" fill="#38A763" opacity="0.8"/>
+  <rect x="255" y="220" width="40" height="6" rx="3" fill="#38A763" opacity="0.8"/>
+  
+  <!-- Aptitudes representation -->
+  <rect x="160" y="240" width="35" height="6" rx="3" fill="#845EC2" opacity="0.8"/>
+  <rect x="205" y="240" width="50" height="6" rx="3" fill="#845EC2" opacity="0.8"/>
+  <rect x="265" y="240" width="30" height="6" rx="3" fill="#845EC2" opacity="0.8"/>
+  
+  <!-- Algorithm visualization -->
+  <path d="M60 300 Q250 250 440 300" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+  <circle cx="60" cy="300" r="4" fill="white" opacity="0.8"/>
+  <circle cx="150" cy="275" r="3" fill="white" opacity="0.6"/>
+  <circle cx="250" cy="260" r="3" fill="white" opacity="0.6"/>
+  <circle cx="350" cy="275" r="3" fill="white" opacity="0.6"/>
+  <circle cx="440" cy="300" r="4" fill="white" opacity="0.8"/>
+  
+  <!-- Decorative elements -->
+  <polygon points="50,50 55,40 60,50 55,60" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="380,50 385,40 390,50 385,60" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="30,350 35,340 40,350 35,360" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="460,340 465,330 470,340 465,350" fill="rgba(255,255,255,0.2)"/>
+</svg>

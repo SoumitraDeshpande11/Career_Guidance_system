@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Test</title>
+  <link rel="stylesheet" href="/test_page/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Career Assessment</h1>
+  </header>
+  <main class="container">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+    <p class="progress-text" id="progressText">Question 1 of 10</p>
+    
+    <form id="quizForm">
+      <!-- Question 1: Aptitudes -->
+      <section class="step active" data-step="1">
+        <h2>Question 1: Your Strongest Aptitudes</h2>
+        <p>Select all that describe you well (choose at least 2)</p>
+        <div class="grid">
+          <label><input type="checkbox" name="aptitudes" value="analytical"> Analytical Thinking</label>
+          <label><input type="checkbox" name="aptitudes" value="creative"> Creative Problem Solving</label>
+          <label><input type="checkbox" name="aptitudes" value="technical"> Technical/Logical</label>
+          <label><input type="checkbox" name="aptitudes" value="people"> People Skills</label>
+          <label><input type="checkbox" name="aptitudes" value="leadership"> Leadership</label>
+          <label><input type="checkbox" name="aptitudes" value="detail"> Detail-Oriented</label>
+          <label><input type="checkbox" name="aptitudes" value="physical"> Physical/Hands-On</label>
+          <label><input type="checkbox" name="aptitudes" value="artistic"> Artistic Expression</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-secondary" id="next1">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 2: Interests -->
+      <section class="step" data-step="2">
+        <h2>Question 2: Career Fields of Interest</h2>
+        <p>Which fields excite you? (choose at least 2)</p>
+        <div class="grid">
+          <label><input type="checkbox" name="interests" value="software"> Software & Technology</label>
+          <label><input type="checkbox" name="interests" value="data"> Data & Analytics</label>
+          <label><input type="checkbox" name="interests" value="design"> Design & UX</label>
+          <label><input type="checkbox" name="interests" value="healthcare"> Healthcare & Medicine</label>
+          <label><input type="checkbox" name="interests" value="business"> Business & Finance</label>
+          <label><input type="checkbox" name="interests" value="education"> Education & Training</label>
+          <label><input type="checkbox" name="interests" value="engineering"> Engineering</label>
+          <label><input type="checkbox" name="interests" value="science"> Science & Research</label>
+          <label><input type="checkbox" name="interests" value="creative"> Creative Arts & Media</label>
+          <label><input type="checkbox" name="interests" value="law"> Law & Government</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back2">Back</button>
+          <button type="button" class="btn-secondary" id="next2">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 3: Work Environment -->
+      <section class="step" data-step="3">
+        <h2>Question 3: Preferred Work Environment</h2>
+        <p>Where do you see yourself working? (choose all that apply)</p>
+        <div class="grid">
+          <label><input type="checkbox" name="workEnvironment" value="office"> Office Setting</label>
+          <label><input type="checkbox" name="workEnvironment" value="remote"> Remote/Work from Home</label>
+          <label><input type="checkbox" name="workEnvironment" value="hybrid"> Hybrid (Mix of both)</label>
+          <label><input type="checkbox" name="workEnvironment" value="field"> Field/Outdoor Work</label>
+          <label><input type="checkbox" name="workEnvironment" value="lab"> Laboratory</label>
+          <label><input type="checkbox" name="workEnvironment" value="hospital"> Hospital/Clinical</label>
+          <label><input type="checkbox" name="workEnvironment" value="workshop"> Workshop/Manufacturing</label>
+          <label><input type="checkbox" name="workEnvironment" value="travel"> Frequent Travel</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back3">Back</button>
+          <button type="button" class="btn-secondary" id="next3">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 4: Education Level -->
+      <section class="step" data-step="4">
+        <h2>Question 4: Education Level</h2>
+        <p>What is your current or planned education level?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="education" value="high-school" required> High School Diploma</label>
+          <label><input type="radio" name="education" value="associate"> Associate Degree (2 years)</label>
+          <label><input type="radio" name="education" value="bachelor"> Bachelor's Degree (4 years)</label>
+          <label><input type="radio" name="education" value="master"> Master's Degree</label>
+          <label><input type="radio" name="education" value="doctorate"> Doctorate/PhD</label>
+          <label><input type="radio" name="education" value="bootcamp"> Bootcamp/Certification</label>
+          <label><input type="radio" name="education" value="self-taught"> Self-Taught</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back4">Back</button>
+          <button type="button" class="btn-secondary" id="next4">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 5: Work Style -->
+      <section class="step" data-step="5">
+        <h2>Question 5: Work Style Preference</h2>
+        <p>How do you prefer to work?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="workStyle" value="independent" required> Independently (solo work)</label>
+          <label><input type="radio" name="workStyle" value="team"> Team Collaboration</label>
+          <label><input type="radio" name="workStyle" value="leadership"> Leading Teams</label>
+          <label><input type="radio" name="workStyle" value="client-facing"> Client-Facing/Customer Service</label>
+          <label><input type="radio" name="workStyle" value="mix"> Mix of Independent & Team Work</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back5">Back</button>
+          <button type="button" class="btn-secondary" id="next5">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 6: Salary Expectations -->
+      <section class="step" data-step="6">
+        <h2>Question 6: Salary Expectations</h2>
+        <p>What is your target salary range?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="salary" value="30-50k" required> $30,000 - $50,000</label>
+          <label><input type="radio" name="salary" value="50-70k"> $50,000 - $70,000</label>
+          <label><input type="radio" name="salary" value="70-100k"> $70,000 - $100,000</label>
+          <label><input type="radio" name="salary" value="100-150k"> $100,000 - $150,000</label>
+          <label><input type="radio" name="salary" value="150k+"> $150,000+</label>
+          <label><input type="radio" name="salary" value="not-priority"> Salary is not my priority</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back6">Back</button>
+          <button type="button" class="btn-secondary" id="next6">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 7: Career Growth -->
+      <section class="step" data-step="7">
+        <h2>Question 7: Career Growth Importance</h2>
+        <p>How important is future job demand and career growth?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="futureDemand" value="critical" required> Critical - I want high job security</label>
+          <label><input type="radio" name="futureDemand" value="important"> Important - Should have good prospects</label>
+          <label><input type="radio" name="futureDemand" value="moderate"> Moderate - Some growth is fine</label>
+          <label><input type="radio" name="futureDemand" value="not-important"> Not important - I'll follow my passion</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back7">Back</button>
+          <button type="button" class="btn-secondary" id="next7">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 8: Problem-Solving Approach -->
+      <section class="step" data-step="8">
+        <h2>Question 8: Problem-Solving Approach</h2>
+        <p>How do you typically approach problems?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="problemSolving" value="data-driven" required> Data-driven & Analytical</label>
+          <label><input type="radio" name="problemSolving" value="creative"> Creative & Innovative</label>
+          <label><input type="radio" name="problemSolving" value="systematic"> Systematic & Methodical</label>
+          <label><input type="radio" name="problemSolving" value="collaborative"> Collaborative & Discussion-based</label>
+          <label><input type="radio" name="problemSolving" value="hands-on"> Hands-on & Experimental</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back8">Back</button>
+          <button type="button" class="btn-secondary" id="next8">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 9: Skills -->
+      <section class="step" data-step="9">
+        <h2>Question 9: Your Current Skills</h2>
+        <p>List your skills (comma separated). Include technical, soft, and domain skills.</p>
+        <textarea id="skillsInput" rows="5" placeholder="e.g., Python, JavaScript, Communication, Leadership, Biology, Excel, Public Speaking, Data Analysis, Design, Writing"></textarea>
+        <p class="hint">Examples: Programming languages, software tools, languages spoken, certifications, soft skills</p>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back9">Back</button>
+          <button type="button" class="btn-secondary" id="next9">Next</button>
+        </div>
+      </section>
+
+      <!-- Question 10: Experience Level -->
+      <section class="step" data-step="10">
+        <h2>Question 10: Experience Level</h2>
+        <p>What is your current professional experience level?</p>
+        <div class="radio-group">
+          <label><input type="radio" name="experience" value="student" required> Student (No work experience)</label>
+          <label><input type="radio" name="experience" value="entry"> Entry Level (0-2 years)</label>
+          <label><input type="radio" name="experience" value="mid"> Mid Level (3-5 years)</label>
+          <label><input type="radio" name="experience" value="senior"> Senior Level (6-10 years)</label>
+          <label><input type="radio" name="experience" value="expert"> Expert (10+ years)</label>
+          <label><input type="radio" name="experience" value="career-change"> Career Changer</label>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn-outline" id="back10">Back</button>
+          <button type="submit" class="btn-primary" id="submitBtn">Get My Career Recommendations</button>
+        </div>
+        <p id="error" class="error" hidden></p>
+      </section>
+    </form>
+  </main>
+  <script src="/test_page/script.js" type="module"></script>
+</body>
+</html>

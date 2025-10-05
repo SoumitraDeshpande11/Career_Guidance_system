@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload Enhanced Careers to Firestore</title>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+    .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    h1 { color: #333; margin-bottom: 10px; }
+    .subtitle { color: #666; margin-bottom: 30px; }
+    button { padding: 15px 30px; font-size: 16px; cursor: pointer; background: #4285f4; color: white; border: none; border-radius: 5px; font-weight: bold; }
+    button:hover { background: #357ae8; }
+    button:disabled { background: #ccc; cursor: not-allowed; }
+    #status { margin-top: 20px; padding: 15px; border-radius: 5px; }
+    .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+    .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+    .info { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+    pre { background: #f5f5f5; padding: 10px; border-radius: 5px; overflow-x: auto; font-size: 12px; }
+    .progress { font-family: monospace; font-size: 14px; line-height: 1.8; }
+    a { color: #4285f4; text-decoration: none; font-weight: bold; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Upload Enhanced Careers to Firestore</h1>
+    <p class="subtitle">This will upload 48 careers with specific, granular skills (Python, React, Docker, etc.) to improve matching scores.</p>
+    
+    <button id="uploadBtn" onclick="uploadCareers()">🚀 Upload Enhanced Careers to Firestore</button>
+    
+    <div id="status"></div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
+    import { getFirestore, collection, doc, setDoc, getDocs } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js';
+    
+    // Firebase config
+    const firebaseConfig = {
+      apiKey: "AIzaSyDvLNyZzxJqrGQBdl3AwYvjLlMIUVcWkZs",
+      authDomain: "career-guidance-bfa29.firebaseapp.com",
+      projectId: "career-guidance-bfa29",
+      storageBucket: "career-guidance-bfa29.firebasestorage.app",
+      messagingSenderId: "1046538683009",
+      appId: "1:1046538683009:web:2b7e3e2f9c0c8f5e8b9c8e"
+    };
+    
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    
+    window.uploadCareers = async function() {
+      const statusDiv = document.getElementById('status');
+      const uploadBtn = document.getElementById('uploadBtn');
+      uploadBtn.disabled = true;
+      
+      statusDiv.className = 'info';
+      statusDiv.innerHTML = '<strong>⏳ Loading enhanced careers data...</strong>';
+      
+      try {
+        // Load the enhanced careers JSON
+        const response = await fetch('/backend/database/enhanced-careers.json');
+        if (!response.ok) throw new Error('Failed to load careers JSON');
+        const careers = await response.json();
+        
+        statusDiv.innerHTML = `<strong>📦 Loaded ${careers.length} careers. Starting upload...</strong><br><br><div class="progress">`;
+        
+        let uploaded = 0;
+        let errors = 0;
+        const errorDetails = [];
+        
+        // Upload each career
+        for (const career of careers) {
+          try {
+            const id = career.careerName.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            await setDoc(doc(db, 'careers', id), {
+              ...career,
+              updatedAt: new Date(),
+              createdAt: new Date()
+            }, { merge: true });
+            
+            uploaded++;
+            const progressDiv = statusDiv.querySelector('.progress');
+            progressDiv.innerHTML = `✅ [${uploaded}/${careers.length}] ${career.careerName} (${career.skillsRequired.length} skills)`;
+            
+            // Small delay to avoid rate limiting
+            await new Promise(resolve => setTimeout(resolve, 100));
+            
+          } catch (err) {
+            errors++;
+            errorDetails.push(`${career.careerName}: ${err.message}`);
+            console.error(`Error uploading ${career.careerName}:`, err);
+          }
+        }
+        
+        // Verify upload
+        const snapshot = await getDocs(collection(db, 'careers'));
+        
+        statusDiv.className = 'success';
+        statusDiv.innerHTML = `
+          <strong>🎉 Upload Complete!</strong><br><br>
+          <div class="progress">
+          ✅ Successfully uploaded: <strong>${uploaded}</strong> careers<br>
+          ❌ Errors: <strong>${errors}</strong><br>
+          ✅ Verified in Firestore: <strong>${snapshot.size}</strong> careers<br><br>
+          </div>
+          <strong>What Changed:</strong><br>
+          • Careers now have 20-30 specific skills each<br>
+          • Software Engineer: Python, JavaScript, React, Docker, etc.<br>
+          • Data Scientist: Python, Pandas, TensorFlow, Tableau, etc.<br>
+          • Match scores should now be 70-90 instead of 36!<br><br>
+          <strong>Next Steps:</strong><br>
+          1. Visit your test page: <a href="/test" target="_blank">Take the Test</a><br>
+          2. Enter specific skills like "Python, React, AWS"<br>
+          3. See much higher match scores! 🎯
+          ${errors > 0 ? '<br><br><strong>Errors:</strong><br><pre>' + errorDetails.join('\\n') + '</pre>' : ''}
+        `;
+        
+        uploadBtn.disabled = false;
+        uploadBtn.textContent = '✅ Upload Complete - Click to Re-upload';
+        
+      } catch (error) {
+        statusDiv.className = 'error';
+        statusDiv.innerHTML = `<strong>❌ Error:</strong><br><pre>${error.message}\n\n${error.stack}</pre>`;
+        console.error('Upload error:', error);
+        uploadBtn.disabled = false;
+      }
+    };
+  </script>
+</body>
+</html>

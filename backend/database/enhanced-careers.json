@@ -1,0 +1,2816 @@
+[
+  {
+    "careerName": "Software Engineer",
+    "description": "Design, develop, and maintain software applications and systems. Work with programming languages, frameworks, and tools to create solutions that meet user needs.",
+    "skillsRequired": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C++",
+      "Git",
+      "GitHub",
+      "Docker",
+      "Kubernetes",
+      "REST API",
+      "GraphQL",
+      "Microservices",
+      "Agile",
+      "Scrum",
+      "JIRA",
+      "CI/CD",
+      "Unit Testing",
+      "Code Review",
+      "Object-Oriented Programming",
+      "Linux",
+      "AWS",
+      "Programming",
+      "Problem Solving",
+      "Software Design",
+      "Debugging",
+      "Version Control",
+      "Algorithms",
+      "Data Structures",
+      "Testing",
+      "API Development",
+      "System Architecture"
+    ],
+    "knowledge": [
+      "Computer Science",
+      "Software Development",
+      "Database Systems",
+      "Web Technologies",
+      "Mobile Development",
+      "Cloud Computing",
+      "DevOps",
+      "Security"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Continuous Learning",
+      "Team Collaboration",
+      "Creative Problem Solving"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science, Software Engineering, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$95,000 - $150,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Engineer",
+      "Tech Lead",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Web Developer",
+      "Mobile Developer",
+      "DevOps Engineer",
+      "Data Engineer"
+    ]
+  },
+  {
+    "careerName": "Data Scientist",
+    "description": "Analyze complex data to derive insights and build predictive models. Use statistical methods and machine learning to solve business problems.",
+    "skillsRequired": [
+      "Python",
+      "R",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "Jupyter",
+      "Tableau",
+      "Power BI",
+      "Excel",
+      "Statistics",
+      "Machine Learning",
+      "Deep Learning",
+      "Data Visualization",
+      "A/B Testing",
+      "Spark",
+      "Hadoop",
+      "Git",
+      "Data Mining",
+      "Big Data",
+      "Statistical Analysis",
+      "Mathematics"
+    ],
+    "knowledge": [
+      "Statistics",
+      "Machine Learning",
+      "Data Analysis",
+      "Business Intelligence",
+      "Database Systems",
+      "Programming",
+      "Mathematics",
+      "Research Methods"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Critical Reasoning",
+      "Pattern Recognition",
+      "Communication",
+      "Research Skills"
+    ],
+    "educationPath": "Master's degree in Data Science, Statistics, Mathematics, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$100,000 - $160,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Data Analyst",
+      "Data Scientist",
+      "Senior Data Scientist",
+      "Lead Data Scientist",
+      "Chief Data Officer"
+    ],
+    "relatedCareers": [
+      "Data Analyst",
+      "Machine Learning Engineer",
+      "Business Intelligence Analyst",
+      "Research Scientist"
+    ]
+  },
+  {
+    "careerName": "UX/UI Designer",
+    "description": "Create intuitive user experiences and interfaces for digital products. Focus on user research, wireframing, and visual design to improve usability.",
+    "skillsRequired": [
+      "Figma",
+      "Adobe XD",
+      "Sketch",
+      "Photoshop",
+      "Illustrator",
+      "InVision",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Wireframing",
+      "Prototyping",
+      "User Research",
+      "Usability Testing",
+      "Design Systems",
+      "Responsive Design",
+      "Accessibility",
+      "User Personas",
+      "Journey Mapping",
+      "Information Architecture",
+      "Visual Design",
+      "Interaction Design",
+      "Adobe Creative Suite",
+      "HTML/CSS",
+      "Design Thinking"
+    ],
+    "knowledge": [
+      "Human-Computer Interaction",
+      "Design Principles",
+      "User Psychology",
+      "Web Design",
+      "Mobile Design",
+      "Accessibility",
+      "Brand Design"
+    ],
+    "abilities": [
+      "Creative Thinking",
+      "Empathy",
+      "Visual Communication",
+      "Problem Solving",
+      "Attention to Detail"
+    ],
+    "educationPath": "Bachelor's degree in Design, HCI, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$75,000 - $120,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Designer",
+      "UX/UI Designer",
+      "Senior Designer",
+      "Design Lead",
+      "Design Director"
+    ],
+    "relatedCareers": [
+      "Product Designer",
+      "Web Designer",
+      "Graphic Designer",
+      "Interaction Designer"
+    ]
+  },
+  {
+    "careerName": "Cybersecurity Analyst",
+    "description": "Protect organizations from cyber threats by monitoring networks, investigating security breaches, and implementing security measures.",
+    "skillsRequired": [
+      "Python",
+      "Linux",
+      "Network Security",
+      "Firewalls",
+      "IDS/IPS",
+      "SIEM",
+      "Penetration Testing",
+      "Wireshark",
+      "Nmap",
+      "Metasploit",
+      "Kali Linux",
+      "Security Auditing",
+      "Incident Response",
+      "Threat Intelligence",
+      "Encryption",
+      "Vulnerability Assessment",
+      "Security Compliance",
+      "ISO 27001",
+      "NIST",
+      "Risk Management",
+      "Threat Analysis",
+      "Risk Assessment",
+      "Security Tools",
+      "Compliance",
+      "Forensics"
+    ],
+    "knowledge": [
+      "Information Security",
+      "Network Protocols",
+      "Operating Systems",
+      "Malware Analysis",
+      "Compliance Frameworks",
+      "Risk Management"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Problem Solving",
+      "Continuous Learning",
+      "Communication"
+    ],
+    "educationPath": "Bachelor's degree in Cybersecurity, Computer Science, or IT",
+    "futureDemand": "High",
+    "averageSalary": "$85,000 - $130,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Security Analyst",
+      "Senior Analyst",
+      "Security Engineer",
+      "Security Manager",
+      "CISO"
+    ],
+    "relatedCareers": [
+      "Penetration Tester",
+      "Security Engineer",
+      "Risk Analyst",
+      "Compliance Officer"
+    ]
+  },
+  {
+    "careerName": "Product Manager",
+    "description": "Lead product development from concept to launch, working with cross-functional teams to deliver products that meet market needs.",
+    "skillsRequired": [
+      "Product Strategy",
+      "Roadmapping",
+      "JIRA",
+      "Confluence",
+      "Agile",
+      "Scrum",
+      "User Stories",
+      "A/B Testing",
+      "Analytics",
+      "Google Analytics",
+      "Mixpanel",
+      "SQL",
+      "Excel",
+      "Presentation",
+      "Stakeholder Management",
+      "Market Research",
+      "Competitive Analysis",
+      "Product Launch",
+      "Feature Prioritization",
+      "User Research",
+      "Market Analysis",
+      "Project Management",
+      "Data Analysis",
+      "Communication",
+      "Leadership",
+      "Prioritization",
+      "Agile Methodology"
+    ],
+    "knowledge": [
+      "Product Development",
+      "Business Strategy",
+      "Market Research",
+      "User Experience",
+      "Technology",
+      "Analytics"
+    ],
+    "abilities": [
+      "Strategic Thinking",
+      "Leadership",
+      "Communication",
+      "Decision Making",
+      "Problem Solving"
+    ],
+    "educationPath": "Bachelor's degree in Business, Engineering, or related field; MBA preferred",
+    "futureDemand": "High",
+    "averageSalary": "$110,000 - $170,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Associate PM",
+      "Product Manager",
+      "Senior PM",
+      "Director of Product",
+      "VP of Product"
+    ],
+    "relatedCareers": [
+      "Business Analyst",
+      "Project Manager",
+      "Marketing Manager",
+      "Strategy Consultant"
+    ]
+  },
+  {
+    "careerName": "Digital Marketing Specialist",
+    "description": "Create and execute digital marketing campaigns across various online channels to drive brand awareness and customer acquisition.",
+    "skillsRequired": [
+      "Google Analytics",
+      "Google Ads",
+      "Facebook Ads",
+      "SEO",
+      "SEM",
+      "Content Marketing",
+      "Email Marketing",
+      "Social Media",
+      "Mailchimp",
+      "HubSpot",
+      "WordPress",
+      "Hootsuite",
+      "Canva",
+      "Photoshop",
+      "Copywriting",
+      "A/B Testing",
+      "Marketing Automation",
+      "CRM",
+      "Analytics",
+      "Campaign Management",
+      "Social Media Marketing",
+      "PPC Advertising"
+    ],
+    "knowledge": [
+      "Digital Marketing",
+      "Consumer Psychology",
+      "Brand Management",
+      "Marketing Analytics",
+      "E-commerce",
+      "Content Strategy"
+    ],
+    "abilities": [
+      "Creative Thinking",
+      "Analytical Skills",
+      "Communication",
+      "Adaptability",
+      "Data Interpretation"
+    ],
+    "educationPath": "Bachelor's degree in Marketing, Communications, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$50,000 - $85,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Marketing Coordinator",
+      "Digital Marketer",
+      "Senior Marketer",
+      "Marketing Manager",
+      "Marketing Director"
+    ],
+    "relatedCareers": [
+      "Content Creator",
+      "SEO Specialist",
+      "Social Media Manager",
+      "Brand Manager"
+    ]
+  },
+  {
+    "careerName": "Cloud Engineer",
+    "description": "Design, implement, and manage cloud infrastructure and services. Work with platforms like AWS, Azure, and Google Cloud.",
+    "skillsRequired": [
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Terraform",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Python",
+      "Bash",
+      "CI/CD",
+      "Jenkins",
+      "GitLab",
+      "Networking",
+      "Security",
+      "Monitoring",
+      "CloudFormation",
+      "Lambda",
+      "EC2",
+      "S3",
+      "Cloud Platforms",
+      "Infrastructure as Code",
+      "DevOps",
+      "Containerization",
+      "Automation"
+    ],
+    "knowledge": [
+      "Cloud Computing",
+      "Networking",
+      "Security",
+      "DevOps",
+      "System Administration",
+      "Infrastructure Management"
+    ],
+    "abilities": [
+      "Technical Problem Solving",
+      "System Thinking",
+      "Automation Mindset",
+      "Continuous Learning",
+      "Collaboration"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science, IT, or related field; Cloud certifications preferred",
+    "futureDemand": "High",
+    "averageSalary": "$90,000 - $140,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Cloud Engineer",
+      "Senior Cloud Engineer",
+      "Cloud Architect",
+      "Cloud Consultant",
+      "Head of Cloud"
+    ],
+    "relatedCareers": [
+      "DevOps Engineer",
+      "Site Reliability Engineer",
+      "Infrastructure Engineer",
+      "Security Engineer"
+    ]
+  },
+  {
+    "careerName": "Financial Analyst",
+    "description": "Analyze financial data, create financial models, and provide recommendations for investment decisions and business strategy.",
+    "skillsRequired": [
+      "Excel",
+      "Financial Modeling",
+      "SQL",
+      "Python",
+      "R",
+      "Bloomberg Terminal",
+      "Tableau",
+      "Power BI",
+      "Valuation",
+      "DCF",
+      "Financial Statements",
+      "Budgeting",
+      "Forecasting",
+      "Risk Analysis",
+      "Investment Analysis",
+      "Accounting",
+      "PowerPoint",
+      "Data Analysis",
+      "VBA",
+      "Financial Reporting",
+      "Financial Analysis",
+      "Risk Assessment",
+      "Presentation Skills"
+    ],
+    "knowledge": [
+      "Finance",
+      "Accounting",
+      "Economics",
+      "Investment Analysis",
+      "Corporate Finance",
+      "Financial Markets"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Quantitative Skills",
+      "Communication",
+      "Critical Thinking"
+    ],
+    "educationPath": "Bachelor's degree in Finance, Economics, Business, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$65,000 - $95,000",
+    "workEnvironment": "Office or Hybrid",
+    "careerPath": [
+      "Junior Analyst",
+      "Financial Analyst",
+      "Senior Analyst",
+      "Associate Director",
+      "Director"
+    ],
+    "relatedCareers": [
+      "Investment Analyst",
+      "Credit Analyst",
+      "Budget Analyst",
+      "Business Analyst"
+    ]
+  },
+  {
+    "careerName": "Nurse Practitioner",
+    "description": "Provide advanced nursing care, diagnose and treat patients, and work independently or in collaboration with physicians.",
+    "skillsRequired": [
+      "Patient Care",
+      "Diagnosis",
+      "Treatment Planning",
+      "Prescribing",
+      "Physical Examination",
+      "Medical Records",
+      "EMR",
+      "Epic",
+      "Cerner",
+      "Patient Education",
+      "Clinical Skills",
+      "Pharmacology",
+      "Pathophysiology",
+      "Health Assessment",
+      "Primary Care",
+      "Acute Care",
+      "Chronic Disease Management",
+      "Communication",
+      "Critical Thinking",
+      "Evidence-Based Practice",
+      "Patient Assessment",
+      "Empathy"
+    ],
+    "knowledge": [
+      "Nursing",
+      "Medicine",
+      "Pharmacology",
+      "Anatomy",
+      "Physiology",
+      "Healthcare Systems",
+      "Patient Care"
+    ],
+    "abilities": [
+      "Compassion",
+      "Clinical Reasoning",
+      "Communication",
+      "Leadership",
+      "Stress Management"
+    ],
+    "educationPath": "Master's degree in Nursing and certification as NP",
+    "futureDemand": "High",
+    "averageSalary": "$95,000 - $125,000",
+    "workEnvironment": "Hospitals, Clinics, Private Practice",
+    "careerPath": [
+      "RN",
+      "NP",
+      "Senior NP",
+      "Lead NP",
+      "Director of Nursing"
+    ],
+    "relatedCareers": [
+      "Registered Nurse",
+      "Physician Assistant",
+      "Clinical Nurse Specialist",
+      "Nurse Manager"
+    ]
+  },
+  {
+    "careerName": "Mechanical Engineer",
+    "description": "Design, develop, and test mechanical devices and systems including engines, machines, and thermal systems.",
+    "skillsRequired": [
+      "CAD",
+      "SolidWorks",
+      "AutoCAD",
+      "CATIA",
+      "Mechanical Design",
+      "3D Modeling",
+      "FEA",
+      "CFD",
+      "Manufacturing",
+      "Materials Science",
+      "Thermodynamics",
+      "Mechanics",
+      "Product Design",
+      "Prototyping",
+      "Testing",
+      "GD&T",
+      "Engineering Drawing",
+      "Project Management",
+      "Problem Solving",
+      "MATLAB",
+      "Engineering Design",
+      "Quality Control"
+    ],
+    "knowledge": [
+      "Mechanical Engineering",
+      "Physics",
+      "Mathematics",
+      "Materials Science",
+      "Manufacturing Processes",
+      "Design Principles"
+    ],
+    "abilities": [
+      "Technical Problem Solving",
+      "Spatial Visualization",
+      "Analytical Thinking",
+      "Creativity",
+      "Attention to Detail"
+    ],
+    "educationPath": "Bachelor's degree in Mechanical Engineering",
+    "futureDemand": "Medium",
+    "averageSalary": "$75,000 - $110,000",
+    "workEnvironment": "Office, Manufacturing, Field",
+    "careerPath": [
+      "Junior Engineer",
+      "Mechanical Engineer",
+      "Senior Engineer",
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Design Engineer",
+      "Manufacturing Engineer",
+      "Project Engineer",
+      "R&D Engineer"
+    ]
+  },
+  {
+    "careerName": "Teacher",
+    "description": "Educate students in various subjects, create lesson plans, and foster learning in classroom environments.",
+    "skillsRequired": [
+      "Lesson Planning",
+      "Classroom Management",
+      "Curriculum Development",
+      "Assessment",
+      "Student Engagement",
+      "Differentiated Instruction",
+      "Educational Technology",
+      "Google Classroom",
+      "Canvas",
+      "Zoom",
+      "PowerPoint",
+      "Communication",
+      "Patience",
+      "Creativity",
+      "Organization",
+      "Subject Matter Expertise",
+      "Grading",
+      "Parent Communication",
+      "Behavior Management",
+      "Mentoring",
+      "Learning Technologies"
+    ],
+    "knowledge": [
+      "Education Theory",
+      "Subject Matter Expertise",
+      "Child Development",
+      "Learning Styles",
+      "Assessment Methods",
+      "Technology Integration"
+    ],
+    "abilities": [
+      "Communication",
+      "Patience",
+      "Creativity",
+      "Leadership",
+      "Empathy"
+    ],
+    "educationPath": "Bachelor's degree in Education or subject area, plus teaching certification",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $70,000",
+    "workEnvironment": "Schools, Online",
+    "careerPath": [
+      "Student Teacher",
+      "Teacher",
+      "Senior Teacher",
+      "Department Head",
+      "Principal"
+    ],
+    "relatedCareers": [
+      "Instructional Designer",
+      "Education Coordinator",
+      "Tutor",
+      "Training Specialist"
+    ]
+  },
+  {
+    "careerName": "Business Analyst",
+    "description": "Analyze business processes and systems to identify improvements and help organizations achieve their goals.",
+    "skillsRequired": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Power BI",
+      "JIRA",
+      "Confluence",
+      "Requirements Gathering",
+      "Process Modeling",
+      "Data Analysis",
+      "Business Intelligence",
+      "Agile",
+      "Scrum",
+      "Stakeholder Management",
+      "Documentation",
+      "Visio",
+      "PowerPoint",
+      "User Stories",
+      "Gap Analysis",
+      "UAT",
+      "Project Management",
+      "Process Analysis",
+      "Process Mapping",
+      "Communication",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Business Process",
+      "Systems Analysis",
+      "Data Analysis",
+      "Project Management",
+      "Business Strategy",
+      "Technology"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Communication",
+      "Problem Solving",
+      "Detail Orientation",
+      "Systems Thinking"
+    ],
+    "educationPath": "Bachelor's degree in Business, IT, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$70,000 - $100,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior BA",
+      "Business Analyst",
+      "Senior BA",
+      "Lead BA",
+      "BA Manager"
+    ],
+    "relatedCareers": [
+      "System Analyst",
+      "Data Analyst",
+      "Project Manager",
+      "Process Analyst"
+    ]
+  },
+  {
+    "careerName": "Graphic Designer",
+    "description": "Create visual concepts and designs for print and digital media including logos, websites, and marketing materials.",
+    "skillsRequired": [
+      "Photoshop",
+      "Illustrator",
+      "InDesign",
+      "Figma",
+      "Canva",
+      "CorelDRAW",
+      "Typography",
+      "Color Theory",
+      "Layout Design",
+      "Branding",
+      "Logo Design",
+      "Print Design",
+      "Digital Design",
+      "Adobe Creative Suite",
+      "Sketch",
+      "Brand Identity",
+      "Visual Communication",
+      "Design Principles",
+      "Mockups",
+      "Prototyping",
+      "Illustration",
+      "Web Design",
+      "Creative Thinking",
+      "Communication"
+    ],
+    "knowledge": [
+      "Design Principles",
+      "Visual Communication",
+      "Branding",
+      "Typography",
+      "Color Theory",
+      "Print Production",
+      "Digital Design"
+    ],
+    "abilities": [
+      "Creativity",
+      "Visual Communication",
+      "Attention to Detail",
+      "Time Management",
+      "Client Relations"
+    ],
+    "educationPath": "Bachelor's degree in Graphic Design, Visual Arts, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $70,000",
+    "workEnvironment": "Office, Remote, or Freelance",
+    "careerPath": [
+      "Junior Designer",
+      "Graphic Designer",
+      "Senior Designer",
+      "Art Director",
+      "Creative Director"
+    ],
+    "relatedCareers": [
+      "Web Designer",
+      "Brand Designer",
+      "Illustrator",
+      "Art Director"
+    ]
+  },
+  {
+    "careerName": "Project Manager",
+    "description": "Plan, execute, and close projects while managing resources, timelines, and stakeholder expectations.",
+    "skillsRequired": [
+      "Project Management",
+      "Agile",
+      "Scrum",
+      "JIRA",
+      "MS Project",
+      "Confluence",
+      "Risk Management",
+      "Budget Management",
+      "Stakeholder Management",
+      "Gantt Charts",
+      "Resource Planning",
+      "PMP",
+      "Prince2",
+      "Kanban",
+      "Sprint Planning",
+      "Team Leadership",
+      "Communication",
+      "Problem Solving",
+      "Excel",
+      "PowerPoint",
+      "Leadership",
+      "Budgeting",
+      "Scheduling",
+      "Team Management",
+      "Agile/Scrum"
+    ],
+    "knowledge": [
+      "Project Management",
+      "Business Process",
+      "Risk Management",
+      "Quality Management",
+      "Resource Management",
+      "Change Management"
+    ],
+    "abilities": [
+      "Leadership",
+      "Communication",
+      "Organization",
+      "Problem Solving",
+      "Decision Making"
+    ],
+    "educationPath": "Bachelor's degree; PMP certification preferred",
+    "futureDemand": "High",
+    "averageSalary": "$80,000 - $120,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Project Coordinator",
+      "Project Manager",
+      "Senior PM",
+      "Program Manager",
+      "Portfolio Manager"
+    ],
+    "relatedCareers": [
+      "Program Manager",
+      "Scrum Master",
+      "Business Analyst",
+      "Operations Manager"
+    ]
+  },
+  {
+    "careerName": "Web Developer",
+    "description": "Build and maintain websites and web applications using HTML, CSS, JavaScript, and various frameworks.",
+    "skillsRequired": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Vue",
+      "Angular",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "Git",
+      "GitHub",
+      "REST API",
+      "GraphQL",
+      "Responsive Design",
+      "TypeScript",
+      "Webpack",
+      "NPM",
+      "Sass",
+      "Web Performance",
+      "Accessibility",
+      "REST APIs"
+    ],
+    "knowledge": [
+      "Web Development",
+      "Frontend Frameworks",
+      "Backend Development",
+      "Database Systems",
+      "Web Standards",
+      "Security"
+    ],
+    "abilities": [
+      "Problem Solving",
+      "Attention to Detail",
+      "Continuous Learning",
+      "Creativity",
+      "Technical Communication"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or bootcamp/self-taught",
+    "futureDemand": "High",
+    "averageSalary": "$70,000 - $120,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Developer",
+      "Web Developer",
+      "Senior Developer",
+      "Lead Developer",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Software Engineer",
+      "UI Developer"
+    ]
+  },
+  {
+    "careerName": "DevOps Engineer",
+    "description": "Automate software delivery and manage infrastructure using CI/CD pipelines, containers, and cloud platforms.",
+    "skillsRequired": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "GitLab CI",
+      "Terraform",
+      "Ansible",
+      "AWS",
+      "Azure",
+      "Linux",
+      "Bash",
+      "Python",
+      "Git",
+      "CI/CD",
+      "Monitoring",
+      "Prometheus",
+      "Grafana",
+      "ELK Stack",
+      "Nginx",
+      "Apache",
+      "Infrastructure as Code",
+      "Scripting",
+      "Cloud Platforms",
+      "Automation"
+    ],
+    "knowledge": [
+      "DevOps Practices",
+      "Cloud Computing",
+      "System Administration",
+      "Networking",
+      "Security",
+      "Automation"
+    ],
+    "abilities": [
+      "Problem Solving",
+      "System Thinking",
+      "Automation Mindset",
+      "Collaboration",
+      "Continuous Learning"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or IT",
+    "futureDemand": "High",
+    "averageSalary": "$95,000 - $145,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "DevOps Engineer",
+      "Senior DevOps Engineer",
+      "DevOps Architect",
+      "SRE",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Cloud Engineer",
+      "Site Reliability Engineer",
+      "Infrastructure Engineer",
+      "Platform Engineer"
+    ]
+  },
+  {
+    "careerName": "Data Engineer",
+    "description": "Build and maintain data pipelines, warehouses, and infrastructure to support data analytics and machine learning.",
+    "skillsRequired": [
+      "ETL",
+      "SQL",
+      "Python",
+      "Data Modeling",
+      "Spark",
+      "Airflow",
+      "Data Warehousing",
+      "Big Data",
+      "Cloud Platforms",
+      "Distributed Systems"
+    ],
+    "knowledge": [
+      "Data Engineering",
+      "Database Systems",
+      "Big Data Technologies",
+      "Cloud Computing",
+      "Data Architecture",
+      "Programming"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Attention to Detail",
+      "System Design",
+      "Optimization"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science, Data Science, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$100,000 - $150,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Data Engineer",
+      "Data Engineer",
+      "Senior Data Engineer",
+      "Lead Data Engineer",
+      "Data Architect"
+    ],
+    "relatedCareers": [
+      "Data Scientist",
+      "Database Administrator",
+      "Big Data Engineer",
+      "Analytics Engineer"
+    ]
+  },
+  {
+    "careerName": "AI/ML Engineer",
+    "description": "Build and deploy machine learning models and AI systems in production environments.",
+    "skillsRequired": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "Keras",
+      "Deep Learning",
+      "Neural Networks",
+      "NLP",
+      "Computer Vision",
+      "Reinforcement Learning",
+      "MLOps",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Git",
+      "Jupyter",
+      "Pandas",
+      "NumPy",
+      "Spark",
+      "Machine Learning",
+      "Model Deployment",
+      "Data Processing"
+    ],
+    "knowledge": [
+      "Machine Learning",
+      "Deep Learning",
+      "Mathematics",
+      "Statistics",
+      "Software Engineering",
+      "Cloud Computing",
+      "Data Science"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Research Skills",
+      "Innovation",
+      "Technical Communication"
+    ],
+    "educationPath": "Master's or PhD in Computer Science, AI, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$120,000 - $180,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "ML Engineer",
+      "Senior ML Engineer",
+      "ML Architect",
+      "Research Scientist",
+      "AI Director"
+    ],
+    "relatedCareers": [
+      "Data Scientist",
+      "Research Scientist",
+      "Computer Vision Engineer",
+      "NLP Engineer"
+    ]
+  },
+  {
+    "careerName": "Database Administrator",
+    "description": "Manage and secure databases for performance, reliability, and availability.",
+    "skillsRequired": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Oracle",
+      "MongoDB",
+      "SQL Server",
+      "Database Design",
+      "Performance Tuning",
+      "Backup and Recovery",
+      "Replication",
+      "High Availability",
+      "Database Security",
+      "Query Optimization",
+      "Indexing",
+      "ETL",
+      "Data Modeling",
+      "NoSQL",
+      "Redis",
+      "Cassandra",
+      "Database Migration",
+      "Database Management",
+      "Backup/Recovery",
+      "Security",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "knowledge": [
+      "Database Systems",
+      "SQL",
+      "Database Architecture",
+      "Security",
+      "Backup Strategies",
+      "Performance Optimization"
+    ],
+    "abilities": [
+      "Attention to Detail",
+      "Problem Solving",
+      "Analytical Thinking",
+      "Organization",
+      "Technical Communication"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or IT",
+    "futureDemand": "Medium",
+    "averageSalary": "$75,000 - $110,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior DBA",
+      "Database Administrator",
+      "Senior DBA",
+      "Lead DBA",
+      "Database Architect"
+    ],
+    "relatedCareers": [
+      "Data Engineer",
+      "System Administrator",
+      "Data Architect",
+      "Database Developer"
+    ]
+  },
+  {
+    "careerName": "Mobile App Developer",
+    "description": "Design and develop mobile applications for iOS and Android platforms.",
+    "skillsRequired": [
+      "Swift",
+      "Kotlin",
+      "React Native",
+      "Flutter",
+      "Mobile UI/UX",
+      "API Integration",
+      "App Store Deployment",
+      "Testing",
+      "Performance Optimization",
+      "Git"
+    ],
+    "knowledge": [
+      "Mobile Development",
+      "iOS/Android Platforms",
+      "Mobile Design Patterns",
+      "App Architecture",
+      "Mobile Security",
+      "User Experience"
+    ],
+    "abilities": [
+      "Problem Solving",
+      "Creativity",
+      "Attention to Detail",
+      "User-Centric Thinking",
+      "Continuous Learning"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or related field",
+    "futureDemand": "High",
+    "averageSalary": "$85,000 - $135,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Mobile Developer",
+      "Mobile Developer",
+      "Senior Mobile Developer",
+      "Lead Mobile Developer",
+      "Mobile Architect"
+    ],
+    "relatedCareers": [
+      "Software Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "UI Developer"
+    ]
+  },
+  {
+    "careerName": "Content Writer",
+    "description": "Create engaging written content for websites, blogs, marketing materials, and social media.",
+    "skillsRequired": [
+      "Copywriting",
+      "SEO",
+      "Content Strategy",
+      "WordPress",
+      "Google Docs",
+      "Grammarly",
+      "Research",
+      "Editing",
+      "Proofreading",
+      "Storytelling",
+      "Social Media",
+      "Blog Writing",
+      "Technical Writing",
+      "Creative Writing",
+      "Content Management",
+      "AP Style",
+      "MLA",
+      "Keyword Research",
+      "Content Marketing",
+      "Email Writing",
+      "Writing",
+      "Grammar",
+      "Content Management Systems"
+    ],
+    "knowledge": [
+      "Content Marketing",
+      "SEO",
+      "Digital Marketing",
+      "Writing Techniques",
+      "Audience Analysis",
+      "Brand Voice"
+    ],
+    "abilities": [
+      "Creativity",
+      "Communication",
+      "Adaptability",
+      "Time Management",
+      "Research Skills"
+    ],
+    "educationPath": "Bachelor's degree in English, Journalism, Communications, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $75,000",
+    "workEnvironment": "Office, Remote, or Freelance",
+    "careerPath": [
+      "Junior Writer",
+      "Content Writer",
+      "Senior Writer",
+      "Content Manager",
+      "Content Director"
+    ],
+    "relatedCareers": [
+      "Copywriter",
+      "Technical Writer",
+      "Editor",
+      "Content Strategist"
+    ]
+  },
+  {
+    "careerName": "Human Resources Manager",
+    "description": "Oversee recruitment, employee relations, benefits, and organizational development.",
+    "skillsRequired": [
+      "Recruitment",
+      "Employee Relations",
+      "Performance Management",
+      "HR Policies",
+      "Conflict Resolution",
+      "Training & Development",
+      "Compensation & Benefits",
+      "HRIS",
+      "Communication",
+      "Leadership"
+    ],
+    "knowledge": [
+      "Human Resources",
+      "Labor Law",
+      "Organizational Behavior",
+      "Talent Management",
+      "Employee Development",
+      "Business Administration"
+    ],
+    "abilities": [
+      "Interpersonal Skills",
+      "Leadership",
+      "Problem Solving",
+      "Empathy",
+      "Strategic Thinking"
+    ],
+    "educationPath": "Bachelor's degree in HR, Business Administration, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$70,000 - $110,000",
+    "workEnvironment": "Office or Hybrid",
+    "careerPath": [
+      "HR Coordinator",
+      "HR Generalist",
+      "HR Manager",
+      "Senior HR Manager",
+      "HR Director"
+    ],
+    "relatedCareers": [
+      "Recruiter",
+      "Training Manager",
+      "Compensation Analyst",
+      "Organizational Development Specialist"
+    ]
+  },
+  {
+    "careerName": "Accountant",
+    "description": "Prepare and examine financial records, ensure accuracy, and ensure taxes are paid properly and on time.",
+    "skillsRequired": [
+      "Accounting",
+      "Financial Reporting",
+      "Tax Preparation",
+      "Auditing",
+      "Excel",
+      "QuickBooks",
+      "GAAP",
+      "Financial Analysis",
+      "Attention to Detail",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Accounting Principles",
+      "Tax Law",
+      "Financial Reporting",
+      "Auditing",
+      "Business Finance",
+      "Regulatory Compliance"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Organization",
+      "Integrity",
+      "Time Management"
+    ],
+    "educationPath": "Bachelor's degree in Accounting; CPA certification preferred",
+    "futureDemand": "Medium",
+    "averageSalary": "$55,000 - $85,000",
+    "workEnvironment": "Office or Hybrid",
+    "careerPath": [
+      "Junior Accountant",
+      "Accountant",
+      "Senior Accountant",
+      "Accounting Manager",
+      "Controller"
+    ],
+    "relatedCareers": [
+      "Auditor",
+      "Tax Accountant",
+      "Financial Analyst",
+      "Bookkeeper"
+    ]
+  },
+  {
+    "careerName": "Civil Engineer",
+    "description": "Plan, design, and oversee construction of infrastructure projects like roads, bridges, and buildings.",
+    "skillsRequired": [
+      "AutoCAD",
+      "Civil 3D",
+      "Structural Analysis",
+      "Construction Management",
+      "Project Management",
+      "Site Planning",
+      "Surveying",
+      "Geotechnical Engineering",
+      "Hydraulics",
+      "Transportation",
+      "Building Codes",
+      "Revit",
+      "Engineering Design",
+      "Cost Estimation",
+      "Contract Management",
+      "Safety",
+      "Environmental Engineering",
+      "Materials Testing",
+      "Technical Drawing",
+      "Communication",
+      "Structural Design",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Civil Engineering",
+      "Structural Engineering",
+      "Construction",
+      "Materials Science",
+      "Environmental Engineering",
+      "Project Management"
+    ],
+    "abilities": [
+      "Technical Problem Solving",
+      "Spatial Visualization",
+      "Leadership",
+      "Attention to Detail",
+      "Communication"
+    ],
+    "educationPath": "Bachelor's degree in Civil Engineering; PE license preferred",
+    "futureDemand": "Medium",
+    "averageSalary": "$70,000 - $105,000",
+    "workEnvironment": "Office and Field",
+    "careerPath": [
+      "Junior Engineer",
+      "Civil Engineer",
+      "Senior Engineer",
+      "Project Manager",
+      "Principal Engineer"
+    ],
+    "relatedCareers": [
+      "Structural Engineer",
+      "Construction Manager",
+      "Transportation Engineer",
+      "Environmental Engineer"
+    ]
+  },
+  {
+    "careerName": "Electrical Engineer",
+    "description": "Design, develop, and test electrical systems and components for various applications.",
+    "skillsRequired": [
+      "Circuit Design",
+      "PCB Design",
+      "Electrical Systems",
+      "AutoCAD",
+      "MATLAB",
+      "Simulink",
+      "Power Systems",
+      "Control Systems",
+      "Embedded Systems",
+      "Microcontrollers",
+      "Arduino",
+      "PLC Programming",
+      "Testing",
+      "Troubleshooting",
+      "Schematics",
+      "Signal Processing",
+      "Electronics",
+      "Power Electronics",
+      "Instrumentation",
+      "Project Management",
+      "Simulation",
+      "Technical Documentation"
+    ],
+    "knowledge": [
+      "Electrical Engineering",
+      "Electronics",
+      "Power Systems",
+      "Control Theory",
+      "Signal Processing",
+      "Electromagnetics"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Attention to Detail",
+      "Innovation",
+      "Technical Communication"
+    ],
+    "educationPath": "Bachelor's degree in Electrical Engineering",
+    "futureDemand": "Medium",
+    "averageSalary": "$75,000 - $115,000",
+    "workEnvironment": "Office, Lab, or Field",
+    "careerPath": [
+      "Junior Engineer",
+      "Electrical Engineer",
+      "Senior Engineer",
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Electronics Engineer",
+      "Power Engineer",
+      "Controls Engineer",
+      "Hardware Engineer"
+    ]
+  },
+  {
+    "careerName": "Physician Assistant",
+    "description": "Practice medicine under physician supervision, conduct exams, diagnose conditions, and provide treatment.",
+    "skillsRequired": [
+      "Patient Care",
+      "Diagnosis",
+      "Treatment",
+      "Physical Examination",
+      "Medical Procedures",
+      "EMR",
+      "Epic",
+      "Cerner",
+      "Prescribing",
+      "Patient Education",
+      "Clinical Skills",
+      "Anatomy",
+      "Physiology",
+      "Pharmacology",
+      "Surgery Assistance",
+      "Emergency Medicine",
+      "Primary Care",
+      "Communication",
+      "Critical Thinking",
+      "Medical Documentation",
+      "Teamwork"
+    ],
+    "knowledge": [
+      "Medicine",
+      "Anatomy",
+      "Physiology",
+      "Pharmacology",
+      "Pathology",
+      "Clinical Practice",
+      "Healthcare Systems"
+    ],
+    "abilities": [
+      "Clinical Reasoning",
+      "Compassion",
+      "Communication",
+      "Decision Making",
+      "Stress Management"
+    ],
+    "educationPath": "Master's degree in Physician Assistant Studies and certification",
+    "futureDemand": "High",
+    "averageSalary": "$100,000 - $130,000",
+    "workEnvironment": "Hospitals, Clinics, Medical Offices",
+    "careerPath": [
+      "PA",
+      "Senior PA",
+      "Lead PA",
+      "PA Supervisor",
+      "Clinical Director"
+    ],
+    "relatedCareers": [
+      "Nurse Practitioner",
+      "Physician",
+      "Registered Nurse",
+      "Medical Assistant"
+    ]
+  },
+  {
+    "careerName": "Pharmacist",
+    "description": "Dispense medications, provide drug information, and counsel patients on proper medication use.",
+    "skillsRequired": [
+      "Pharmacy",
+      "Medication Dispensing",
+      "Drug Interactions",
+      "Patient Counseling",
+      "Prescription Verification",
+      "Pharmacology",
+      "Clinical Pharmacy",
+      "Compounding",
+      "Inventory Management",
+      "Healthcare",
+      "Patient Safety",
+      "Drug Information",
+      "Immunizations",
+      "Pharmacy Software",
+      "Communication",
+      "Attention to Detail",
+      "Regulatory Compliance",
+      "Insurance",
+      "Medication Therapy Management",
+      "Clinical Guidelines",
+      "Prescription Processing",
+      "Clinical Knowledge",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Pharmacology",
+      "Pharmacy Practice",
+      "Drug Therapy",
+      "Healthcare Systems",
+      "Pharmaceutical Sciences",
+      "Patient Care"
+    ],
+    "abilities": [
+      "Attention to Detail",
+      "Communication",
+      "Critical Thinking",
+      "Empathy",
+      "Decision Making"
+    ],
+    "educationPath": "Doctor of Pharmacy (PharmD) degree and licensure",
+    "futureDemand": "Medium",
+    "averageSalary": "$110,000 - $140,000",
+    "workEnvironment": "Pharmacies, Hospitals, Clinics",
+    "careerPath": [
+      "Staff Pharmacist",
+      "Clinical Pharmacist",
+      "Pharmacy Manager",
+      "Director of Pharmacy",
+      "Pharmacy Consultant"
+    ],
+    "relatedCareers": [
+      "Clinical Pharmacist",
+      "Hospital Pharmacist",
+      "Pharmaceutical Researcher",
+      "Pharmacy Technician"
+    ]
+  },
+  {
+    "careerName": "Physical Therapist",
+    "description": "Help patients recover from injuries and improve mobility through exercise, manual therapy, and education.",
+    "skillsRequired": [
+      "Patient Assessment",
+      "Treatment Planning",
+      "Manual Therapy",
+      "Exercise Prescription",
+      "Patient Education",
+      "Rehabilitation",
+      "Documentation",
+      "Communication",
+      "Anatomy Knowledge",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Physical Therapy",
+      "Anatomy",
+      "Physiology",
+      "Biomechanics",
+      "Rehabilitation",
+      "Exercise Science",
+      "Patient Care"
+    ],
+    "abilities": [
+      "Empathy",
+      "Physical Stamina",
+      "Communication",
+      "Problem Solving",
+      "Patience"
+    ],
+    "educationPath": "Doctor of Physical Therapy (DPT) degree and licensure",
+    "futureDemand": "High",
+    "averageSalary": "$75,000 - $95,000",
+    "workEnvironment": "Hospitals, Clinics, Rehabilitation Centers",
+    "careerPath": [
+      "PT",
+      "Senior PT",
+      "Clinical Specialist",
+      "PT Manager",
+      "Director of Rehabilitation"
+    ],
+    "relatedCareers": [
+      "Occupational Therapist",
+      "Sports Medicine Specialist",
+      "Chiropractor",
+      "Athletic Trainer"
+    ]
+  },
+  {
+    "careerName": "Architect",
+    "description": "Design buildings and structures, create plans, and oversee construction projects.",
+    "skillsRequired": [
+      "Architectural Design",
+      "CAD",
+      "3D Modeling",
+      "Building Codes",
+      "Project Management",
+      "Structural Systems",
+      "Sustainability",
+      "Visualization",
+      "Client Relations",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Architecture",
+      "Building Design",
+      "Construction",
+      "Structural Engineering",
+      "Building Codes",
+      "Sustainability",
+      "History of Architecture"
+    ],
+    "abilities": [
+      "Creative Thinking",
+      "Spatial Visualization",
+      "Attention to Detail",
+      "Communication",
+      "Technical Skills"
+    ],
+    "educationPath": "Bachelor's or Master's degree in Architecture; licensure required",
+    "futureDemand": "Medium",
+    "averageSalary": "$70,000 - $110,000",
+    "workEnvironment": "Office and Field",
+    "careerPath": [
+      "Junior Architect",
+      "Architect",
+      "Senior Architect",
+      "Project Architect",
+      "Principal Architect"
+    ],
+    "relatedCareers": [
+      "Interior Designer",
+      "Urban Planner",
+      "Landscape Architect",
+      "Construction Manager"
+    ]
+  },
+  {
+    "careerName": "Sales Manager",
+    "description": "Lead sales teams, develop sales strategies, and drive revenue growth for organizations.",
+    "skillsRequired": [
+      "Sales Strategy",
+      "CRM",
+      "Salesforce",
+      "HubSpot",
+      "Lead Generation",
+      "Pipeline Management",
+      "Negotiation",
+      "Closing",
+      "Account Management",
+      "Sales Forecasting",
+      "Team Leadership",
+      "Customer Relationship",
+      "Presentation",
+      "Excel",
+      "Sales Analytics",
+      "Cold Calling",
+      "Prospecting",
+      "Contract Negotiation",
+      "Territory Management",
+      "Revenue Growth",
+      "Customer Relationship Management",
+      "Forecasting",
+      "Communication",
+      "Coaching",
+      "CRM Software",
+      "Data Analysis"
+    ],
+    "knowledge": [
+      "Sales Management",
+      "Business Development",
+      "Marketing",
+      "Customer Psychology",
+      "Product Knowledge",
+      "Market Analysis"
+    ],
+    "abilities": [
+      "Leadership",
+      "Persuasion",
+      "Strategic Thinking",
+      "Communication",
+      "Motivation"
+    ],
+    "educationPath": "Bachelor's degree in Business, Marketing, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$75,000 - $130,000",
+    "workEnvironment": "Office, Remote, or Field",
+    "careerPath": [
+      "Sales Representative",
+      "Senior Sales Rep",
+      "Sales Manager",
+      "Regional Sales Manager",
+      "VP of Sales"
+    ],
+    "relatedCareers": [
+      "Business Development Manager",
+      "Account Manager",
+      "Marketing Manager",
+      "Customer Success Manager"
+    ]
+  },
+  {
+    "careerName": "Operations Manager",
+    "description": "Oversee daily operations, optimize processes, and ensure efficient business functioning.",
+    "skillsRequired": [
+      "Operations Management",
+      "Process Improvement",
+      "Lean",
+      "Six Sigma",
+      "Supply Chain",
+      "Inventory Management",
+      "Quality Control",
+      "Project Management",
+      "Budget Management",
+      "Team Leadership",
+      "KPI Tracking",
+      "Excel",
+      "ERP Systems",
+      "SAP",
+      "Oracle",
+      "Logistics",
+      "Vendor Management",
+      "Cost Reduction",
+      "Efficiency Optimization",
+      "Data Analysis",
+      "Problem Solving",
+      "Communication"
+    ],
+    "knowledge": [
+      "Operations Management",
+      "Business Process",
+      "Supply Chain",
+      "Quality Management",
+      "Logistics",
+      "Business Strategy"
+    ],
+    "abilities": [
+      "Leadership",
+      "Analytical Thinking",
+      "Organization",
+      "Decision Making",
+      "Problem Solving"
+    ],
+    "educationPath": "Bachelor's degree in Business, Operations Management, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$70,000 - $110,000",
+    "workEnvironment": "Office, Manufacturing, or Warehouse",
+    "careerPath": [
+      "Operations Coordinator",
+      "Operations Manager",
+      "Senior Operations Manager",
+      "Director of Operations",
+      "COO"
+    ],
+    "relatedCareers": [
+      "Supply Chain Manager",
+      "Project Manager",
+      "General Manager",
+      "Process Improvement Manager"
+    ]
+  },
+  {
+    "careerName": "Social Media Manager",
+    "description": "Develop and execute social media strategies to build brand presence and engage audiences.",
+    "skillsRequired": [
+      "Social Media Marketing",
+      "Content Creation",
+      "Facebook",
+      "Instagram",
+      "Twitter",
+      "LinkedIn",
+      "TikTok",
+      "Hootsuite",
+      "Buffer",
+      "Canva",
+      "Photoshop",
+      "Analytics",
+      "Community Management",
+      "Social Media Strategy",
+      "Copywriting",
+      "Engagement",
+      "Influencer Marketing",
+      "Paid Social",
+      "Content Calendar",
+      "Brand Voice",
+      "Graphic Design",
+      "Paid Social Advertising",
+      "Trend Analysis",
+      "Communication"
+    ],
+    "knowledge": [
+      "Social Media Platforms",
+      "Digital Marketing",
+      "Content Strategy",
+      "Brand Management",
+      "Consumer Behavior",
+      "Analytics"
+    ],
+    "abilities": [
+      "Creativity",
+      "Communication",
+      "Adaptability",
+      "Analytical Thinking",
+      "Trend Awareness"
+    ],
+    "educationPath": "Bachelor's degree in Marketing, Communications, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$50,000 - $85,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Social Media Coordinator",
+      "Social Media Manager",
+      "Senior Social Media Manager",
+      "Social Media Director",
+      "Head of Social"
+    ],
+    "relatedCareers": [
+      "Digital Marketing Specialist",
+      "Content Creator",
+      "Brand Manager",
+      "Community Manager"
+    ]
+  },
+  {
+    "careerName": "Supply Chain Manager",
+    "description": "Oversee supply chain operations including procurement, logistics, and inventory management.",
+    "skillsRequired": [
+      "Supply Chain Management",
+      "Logistics",
+      "Procurement",
+      "Inventory Management",
+      "Vendor Management",
+      "Forecasting",
+      "Data Analysis",
+      "Negotiation",
+      "ERP Systems",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Supply Chain",
+      "Logistics",
+      "Operations Management",
+      "Procurement",
+      "Inventory Control",
+      "Business Process"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Organization",
+      "Leadership",
+      "Problem Solving",
+      "Communication"
+    ],
+    "educationPath": "Bachelor's degree in Supply Chain, Business, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$75,000 - $115,000",
+    "workEnvironment": "Office, Warehouse, or Hybrid",
+    "careerPath": [
+      "Supply Chain Analyst",
+      "Supply Chain Manager",
+      "Senior Manager",
+      "Director of Supply Chain",
+      "VP of Supply Chain"
+    ],
+    "relatedCareers": [
+      "Logistics Manager",
+      "Procurement Manager",
+      "Operations Manager",
+      "Warehouse Manager"
+    ]
+  },
+  {
+    "careerName": "Environmental Scientist",
+    "description": "Study environmental issues, conduct research, and develop solutions to protect natural resources.",
+    "skillsRequired": [
+      "Environmental Science",
+      "Data Analysis",
+      "Field Research",
+      "GIS",
+      "ArcGIS",
+      "QGIS",
+      "Environmental Regulations",
+      "EPA",
+      "Sampling",
+      "Water Quality",
+      "Air Quality",
+      "Soil Analysis",
+      "Report Writing",
+      "Environmental Impact Assessment",
+      "Sustainability",
+      "Ecology",
+      "Chemistry",
+      "Statistics",
+      "Excel",
+      "Communication",
+      "Lab Techniques",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Environmental Science",
+      "Ecology",
+      "Chemistry",
+      "Biology",
+      "Environmental Law",
+      "Sustainability",
+      "Research Methods"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Research Skills",
+      "Problem Solving",
+      "Communication"
+    ],
+    "educationPath": "Bachelor's degree in Environmental Science or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$60,000 - $90,000",
+    "workEnvironment": "Field, Lab, or Office",
+    "careerPath": [
+      "Environmental Technician",
+      "Environmental Scientist",
+      "Senior Scientist",
+      "Project Manager",
+      "Environmental Director"
+    ],
+    "relatedCareers": [
+      "Environmental Engineer",
+      "Conservation Scientist",
+      "Ecologist",
+      "Sustainability Consultant"
+    ]
+  },
+  {
+    "careerName": "Biomedical Engineer",
+    "description": "Design and develop medical devices, equipment, and systems to improve healthcare.",
+    "skillsRequired": [
+      "Medical Devices",
+      "Biomechanics",
+      "Biomaterials",
+      "CAD",
+      "SolidWorks",
+      "MATLAB",
+      "Medical Imaging",
+      "Regulatory Compliance",
+      "FDA",
+      "ISO 13485",
+      "Clinical Testing",
+      "Product Development",
+      "Prototyping",
+      "Anatomy",
+      "Physiology",
+      "Data Analysis",
+      "Research",
+      "Problem Solving",
+      "Technical Documentation",
+      "Project Management",
+      "Biomedical Engineering",
+      "Medical Device Design",
+      "Testing",
+      "Electronics"
+    ],
+    "knowledge": [
+      "Biomedical Engineering",
+      "Biology",
+      "Medicine",
+      "Engineering Design",
+      "Medical Devices",
+      "Regulatory Standards"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Innovation",
+      "Attention to Detail",
+      "Problem Solving",
+      "Technical Communication"
+    ],
+    "educationPath": "Bachelor's degree in Biomedical Engineering",
+    "futureDemand": "High",
+    "averageSalary": "$75,000 - $110,000",
+    "workEnvironment": "Lab, Office, or Manufacturing",
+    "careerPath": [
+      "Junior Engineer",
+      "Biomedical Engineer",
+      "Senior Engineer",
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "relatedCareers": [
+      "Medical Device Engineer",
+      "Clinical Engineer",
+      "Biomechanical Engineer",
+      "Research Scientist"
+    ]
+  },
+  {
+    "careerName": "Veterinarian",
+    "description": "Diagnose and treat diseases and injuries in animals, perform surgeries, and provide preventive care.",
+    "skillsRequired": [
+      "Veterinary Medicine",
+      "Diagnosis",
+      "Surgery",
+      "Animal Care",
+      "Pharmacology",
+      "Client Communication",
+      "Medical Records",
+      "Emergency Care",
+      "Compassion",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Veterinary Medicine",
+      "Animal Anatomy",
+      "Physiology",
+      "Pharmacology",
+      "Surgery",
+      "Animal Behavior"
+    ],
+    "abilities": [
+      "Compassion",
+      "Clinical Reasoning",
+      "Physical Stamina",
+      "Communication",
+      "Decision Making"
+    ],
+    "educationPath": "Doctor of Veterinary Medicine (DVM) degree and licensure",
+    "futureDemand": "Medium",
+    "averageSalary": "$85,000 - $120,000",
+    "workEnvironment": "Veterinary Clinics, Hospitals, or Mobile",
+    "careerPath": [
+      "Associate Veterinarian",
+      "Veterinarian",
+      "Senior Veterinarian",
+      "Practice Owner",
+      "Veterinary Specialist"
+    ],
+    "relatedCareers": [
+      "Veterinary Technician",
+      "Animal Scientist",
+      "Veterinary Surgeon",
+      "Zoo Veterinarian"
+    ]
+  },
+  {
+    "careerName": "Chef",
+    "description": "Prepare and cook food, create menus, manage kitchen staff, and ensure food quality and safety.",
+    "skillsRequired": [
+      "Cooking",
+      "Food Preparation",
+      "Menu Planning",
+      "Recipe Development",
+      "Kitchen Management",
+      "Food Safety",
+      "HACCP",
+      "Culinary Techniques",
+      "Plating",
+      "Inventory Management",
+      "Cost Control",
+      "Team Leadership",
+      "Creativity",
+      "Time Management",
+      "Knife Skills",
+      "Baking",
+      "Grilling",
+      "Saut\u00e9ing",
+      "Food Presentation",
+      "Customer Service",
+      "Leadership"
+    ],
+    "knowledge": [
+      "Culinary Arts",
+      "Food Science",
+      "Nutrition",
+      "Kitchen Operations",
+      "Food Safety",
+      "Menu Development"
+    ],
+    "abilities": [
+      "Creativity",
+      "Leadership",
+      "Physical Stamina",
+      "Attention to Detail",
+      "Time Management"
+    ],
+    "educationPath": "Culinary school or apprenticeship; experience required",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $85,000",
+    "workEnvironment": "Restaurants, Hotels, Catering",
+    "careerPath": [
+      "Line Cook",
+      "Sous Chef",
+      "Chef de Cuisine",
+      "Executive Chef",
+      "Corporate Chef"
+    ],
+    "relatedCareers": [
+      "Pastry Chef",
+      "Private Chef",
+      "Food Stylist",
+      "Restaurant Manager"
+    ]
+  },
+  {
+    "careerName": "Lawyer",
+    "description": "Represent clients in legal matters, provide legal advice, and advocate in court proceedings.",
+    "skillsRequired": [
+      "Legal Research",
+      "Legal Writing",
+      "Contract Law",
+      "Litigation",
+      "Negotiation",
+      "Case Management",
+      "Legal Analysis",
+      "Court Procedures",
+      "Client Communication",
+      "Legal Documentation",
+      "Westlaw",
+      "LexisNexis",
+      "Trial Preparation",
+      "Deposition",
+      "Legal Strategy",
+      "Compliance",
+      "Regulatory Law",
+      "Critical Thinking",
+      "Persuasion",
+      "Ethics",
+      "Client Counseling",
+      "Case Analysis",
+      "Contract Review",
+      "Oral Advocacy",
+      "Communication"
+    ],
+    "knowledge": [
+      "Law",
+      "Legal Procedures",
+      "Case Law",
+      "Statutes",
+      "Legal Ethics",
+      "Court Systems"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Communication",
+      "Persuasion",
+      "Attention to Detail",
+      "Problem Solving"
+    ],
+    "educationPath": "Juris Doctor (JD) degree and bar exam passage",
+    "futureDemand": "Medium",
+    "averageSalary": "$80,000 - $160,000",
+    "workEnvironment": "Law Firms, Courts, Corporate Offices",
+    "careerPath": [
+      "Associate Attorney",
+      "Attorney",
+      "Senior Attorney",
+      "Partner",
+      "Judge"
+    ],
+    "relatedCareers": [
+      "Paralegal",
+      "Legal Consultant",
+      "Corporate Counsel",
+      "Judge"
+    ]
+  },
+  {
+    "careerName": "Psychologist",
+    "description": "Study human behavior and mental processes, provide therapy, and conduct psychological assessments.",
+    "skillsRequired": [
+      "Psychology",
+      "Clinical Assessment",
+      "Therapy",
+      "Counseling",
+      "Cognitive Behavioral Therapy",
+      "Psychotherapy",
+      "Diagnosis",
+      "Treatment Planning",
+      "Patient Care",
+      "Mental Health",
+      "Research",
+      "Data Analysis",
+      "SPSS",
+      "Psychological Testing",
+      "Report Writing",
+      "Communication",
+      "Empathy",
+      "Active Listening",
+      "Ethics",
+      "Crisis Intervention",
+      "Psychological Assessment",
+      "Documentation"
+    ],
+    "knowledge": [
+      "Psychology",
+      "Mental Health",
+      "Human Behavior",
+      "Research Methods",
+      "Psychotherapy",
+      "Assessment Tools"
+    ],
+    "abilities": [
+      "Empathy",
+      "Active Listening",
+      "Critical Thinking",
+      "Communication",
+      "Patience"
+    ],
+    "educationPath": "Doctoral degree in Psychology (PhD or PsyD) and licensure",
+    "futureDemand": "High",
+    "averageSalary": "$75,000 - $110,000",
+    "workEnvironment": "Clinics, Hospitals, Private Practice, Schools",
+    "careerPath": [
+      "Psychology Intern",
+      "Psychologist",
+      "Senior Psychologist",
+      "Clinical Director",
+      "Private Practice Owner"
+    ],
+    "relatedCareers": [
+      "Clinical Psychologist",
+      "Counselor",
+      "Therapist",
+      "School Psychologist"
+    ]
+  },
+  {
+    "careerName": "Real Estate Agent",
+    "description": "Help clients buy, sell, and rent properties while providing market expertise and negotiation support.",
+    "skillsRequired": [
+      "Real Estate",
+      "Sales",
+      "Negotiation",
+      "Market Analysis",
+      "Property Valuation",
+      "Client Relations",
+      "MLS",
+      "CRM",
+      "Marketing",
+      "Social Media",
+      "Photography",
+      "Staging",
+      "Contract Management",
+      "Closing",
+      "Networking",
+      "Communication",
+      "Customer Service",
+      "Lead Generation",
+      "Property Showing",
+      "Market Research",
+      "Contract Knowledge",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Real Estate",
+      "Property Law",
+      "Market Trends",
+      "Financing",
+      "Contract Law",
+      "Local Markets"
+    ],
+    "abilities": [
+      "Communication",
+      "Persuasion",
+      "Networking",
+      "Self-Motivation",
+      "Customer Service"
+    ],
+    "educationPath": "Real estate license; Bachelor's degree helpful but not required",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $100,000 (commission-based)",
+    "workEnvironment": "Office, Field, or Remote",
+    "careerPath": [
+      "Real Estate Agent",
+      "Senior Agent",
+      "Broker",
+      "Managing Broker",
+      "Real Estate Developer"
+    ],
+    "relatedCareers": [
+      "Real Estate Broker",
+      "Property Manager",
+      "Real Estate Appraiser",
+      "Mortgage Broker"
+    ]
+  },
+  {
+    "careerName": "Video Editor",
+    "description": "Edit video content for films, TV, marketing, and digital media using editing software.",
+    "skillsRequired": [
+      "Adobe Premiere Pro",
+      "Final Cut Pro",
+      "After Effects",
+      "DaVinci Resolve",
+      "Avid",
+      "Video Editing",
+      "Color Grading",
+      "Audio Editing",
+      "Motion Graphics",
+      "Visual Effects",
+      "Storytelling",
+      "Cinematography",
+      "Video Production",
+      "Sound Design",
+      "Transitions",
+      "Compositing",
+      "Rendering",
+      "Video Compression",
+      "YouTube",
+      "Social Media Video",
+      "Adobe Premiere",
+      "Attention to Detail",
+      "Creativity",
+      "Time Management"
+    ],
+    "knowledge": [
+      "Video Production",
+      "Editing Techniques",
+      "Visual Storytelling",
+      "Audio Production",
+      "Color Theory",
+      "File Formats"
+    ],
+    "abilities": [
+      "Creativity",
+      "Attention to Detail",
+      "Technical Skills",
+      "Time Management",
+      "Visual Communication"
+    ],
+    "educationPath": "Bachelor's degree in Film, Media, or related field; portfolio important",
+    "futureDemand": "High",
+    "averageSalary": "$50,000 - $85,000",
+    "workEnvironment": "Office, Studio, or Remote",
+    "careerPath": [
+      "Assistant Editor",
+      "Video Editor",
+      "Senior Editor",
+      "Lead Editor",
+      "Post-Production Supervisor"
+    ],
+    "relatedCareers": [
+      "Videographer",
+      "Motion Graphics Designer",
+      "Colorist",
+      "Content Creator"
+    ]
+  },
+  {
+    "careerName": "Event Planner",
+    "description": "Organize and coordinate events including conferences, weddings, and corporate functions.",
+    "skillsRequired": [
+      "Event Planning",
+      "Project Management",
+      "Budget Management",
+      "Vendor Management",
+      "Negotiation",
+      "Timeline Management",
+      "Client Relations",
+      "Marketing",
+      "Social Media",
+      "Event Design",
+      "Logistics",
+      "Problem Solving",
+      "Communication",
+      "Organization",
+      "Creativity",
+      "Contract Management",
+      "Event Marketing",
+      "Catering",
+      "Venue Selection",
+      "Excel",
+      "Budgeting",
+      "Time Management"
+    ],
+    "knowledge": [
+      "Event Management",
+      "Hospitality",
+      "Logistics",
+      "Vendor Relations",
+      "Marketing",
+      "Budget Management"
+    ],
+    "abilities": [
+      "Organization",
+      "Communication",
+      "Creativity",
+      "Problem Solving",
+      "Multitasking"
+    ],
+    "educationPath": "Bachelor's degree in Hospitality, Event Management, or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$45,000 - $75,000",
+    "workEnvironment": "Office, Event Venues, or Remote",
+    "careerPath": [
+      "Event Coordinator",
+      "Event Planner",
+      "Senior Planner",
+      "Event Manager",
+      "Director of Events"
+    ],
+    "relatedCareers": [
+      "Wedding Planner",
+      "Meeting Planner",
+      "Conference Coordinator",
+      "Catering Manager"
+    ]
+  },
+  {
+    "careerName": "Translator/Interpreter",
+    "description": "Convert written or spoken content from one language to another while maintaining meaning and context.",
+    "skillsRequired": [
+      "Language Proficiency",
+      "Translation",
+      "Interpretation",
+      "Cultural Knowledge",
+      "Writing",
+      "Listening",
+      "Attention to Detail",
+      "Research",
+      "Subject Matter Expertise",
+      "Communication"
+    ],
+    "knowledge": [
+      "Languages",
+      "Cultural Studies",
+      "Translation Techniques",
+      "Linguistics",
+      "Subject Matter",
+      "Localization"
+    ],
+    "abilities": [
+      "Language Skills",
+      "Cultural Sensitivity",
+      "Attention to Detail",
+      "Communication",
+      "Concentration"
+    ],
+    "educationPath": "Bachelor's degree in Languages, Translation, or related field; certification preferred",
+    "futureDemand": "Medium",
+    "averageSalary": "$50,000 - $80,000",
+    "workEnvironment": "Office, Remote, or On-site",
+    "careerPath": [
+      "Junior Translator",
+      "Translator",
+      "Senior Translator",
+      "Lead Translator",
+      "Translation Manager"
+    ],
+    "relatedCareers": [
+      "Interpreter",
+      "Localization Specialist",
+      "Language Teacher",
+      "Subtitler"
+    ]
+  },
+  {
+    "careerName": "Industrial Designer",
+    "description": "Design and develop products focusing on functionality, aesthetics, and user experience.",
+    "skillsRequired": [
+      "Product Design",
+      "CAD",
+      "3D Modeling",
+      "Sketching",
+      "Prototyping",
+      "Materials Knowledge",
+      "Manufacturing Processes",
+      "User Research",
+      "Creativity",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Industrial Design",
+      "Product Development",
+      "Manufacturing",
+      "Materials Science",
+      "Ergonomics",
+      "Design Thinking"
+    ],
+    "abilities": [
+      "Creativity",
+      "Spatial Visualization",
+      "Technical Skills",
+      "Problem Solving",
+      "Attention to Detail"
+    ],
+    "educationPath": "Bachelor's degree in Industrial Design or related field",
+    "futureDemand": "Medium",
+    "averageSalary": "$60,000 - $95,000",
+    "workEnvironment": "Office, Studio, or Manufacturing",
+    "careerPath": [
+      "Junior Designer",
+      "Industrial Designer",
+      "Senior Designer",
+      "Design Manager",
+      "Design Director"
+    ],
+    "relatedCareers": [
+      "Product Designer",
+      "UX Designer",
+      "Mechanical Engineer",
+      "Furniture Designer"
+    ]
+  },
+  {
+    "careerName": "Quality Assurance Engineer",
+    "description": "Test software applications to identify bugs and ensure quality standards are met.",
+    "skillsRequired": [
+      "Testing",
+      "Test Automation",
+      "Bug Tracking",
+      "Test Planning",
+      "Selenium",
+      "API Testing",
+      "Regression Testing",
+      "Attention to Detail",
+      "Problem Solving",
+      "Documentation"
+    ],
+    "knowledge": [
+      "Software Testing",
+      "QA Methodologies",
+      "Test Automation",
+      "Software Development",
+      "Bug Tracking Tools",
+      "Agile"
+    ],
+    "abilities": [
+      "Attention to Detail",
+      "Analytical Thinking",
+      "Problem Solving",
+      "Communication",
+      "Patience"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or related field",
+    "futureDemand": "High",
+    "averageSalary": "$70,000 - $110,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "QA Tester",
+      "QA Engineer",
+      "Senior QA Engineer",
+      "QA Lead",
+      "QA Manager"
+    ],
+    "relatedCareers": [
+      "Test Automation Engineer",
+      "Software Developer",
+      "DevOps Engineer",
+      "Performance Tester"
+    ]
+  },
+  {
+    "careerName": "Blockchain Developer",
+    "description": "Develop blockchain-based applications, smart contracts, and decentralized systems.",
+    "skillsRequired": [
+      "Solidity",
+      "Ethereum",
+      "Smart Contracts",
+      "Web3.js",
+      "Blockchain",
+      "Cryptocurrency",
+      "DeFi",
+      "NFT",
+      "Truffle",
+      "Hardhat",
+      "JavaScript",
+      "Node.js",
+      "Cryptography",
+      "Consensus Algorithms",
+      "Distributed Systems",
+      "Git",
+      "React",
+      "Testing",
+      "Security",
+      "Token Standards",
+      "Web3",
+      "Programming",
+      "Problem Solving"
+    ],
+    "knowledge": [
+      "Blockchain Technology",
+      "Cryptocurrency",
+      "Distributed Systems",
+      "Cryptography",
+      "Smart Contracts",
+      "DeFi"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Innovation",
+      "Continuous Learning",
+      "Technical Communication"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science or related field; blockchain certifications helpful",
+    "futureDemand": "High",
+    "averageSalary": "$100,000 - $160,000",
+    "workEnvironment": "Office, Remote, or Hybrid",
+    "careerPath": [
+      "Junior Blockchain Developer",
+      "Blockchain Developer",
+      "Senior Developer",
+      "Blockchain Architect",
+      "Blockchain Consultant"
+    ],
+    "relatedCareers": [
+      "Smart Contract Developer",
+      "Cryptocurrency Developer",
+      "DeFi Developer",
+      "Software Engineer"
+    ]
+  },
+  {
+    "careerName": "Game Developer",
+    "description": "Design and develop video games for various platforms including consoles, PC, and mobile.",
+    "skillsRequired": [
+      "Unity",
+      "Unreal Engine",
+      "C#",
+      "C++",
+      "Game Design",
+      "3D Modeling",
+      "Animation",
+      "Physics",
+      "AI Programming",
+      "Multiplayer",
+      "Game Mechanics",
+      "Level Design",
+      "Shader Programming",
+      "Version Control",
+      "Git",
+      "Debugging",
+      "Optimization",
+      "Mobile Games",
+      "Console Games",
+      "VR/AR",
+      "Game Development",
+      "3D Graphics",
+      "Problem Solving",
+      "Creativity"
+    ],
+    "knowledge": [
+      "Game Development",
+      "Computer Graphics",
+      "Game Design",
+      "Programming",
+      "Game Engines",
+      "Animation"
+    ],
+    "abilities": [
+      "Creativity",
+      "Problem Solving",
+      "Technical Skills",
+      "Attention to Detail",
+      "Teamwork"
+    ],
+    "educationPath": "Bachelor's degree in Computer Science, Game Development, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$70,000 - $120,000",
+    "workEnvironment": "Office or Remote",
+    "careerPath": [
+      "Junior Game Developer",
+      "Game Developer",
+      "Senior Developer",
+      "Lead Developer",
+      "Game Director"
+    ],
+    "relatedCareers": [
+      "Game Designer",
+      "Graphics Programmer",
+      "Gameplay Programmer",
+      "Technical Artist"
+    ]
+  },
+  {
+    "careerName": "Renewable Energy Engineer",
+    "description": "Design and develop renewable energy systems including solar, wind, and hydroelectric power.",
+    "skillsRequired": [
+      "Renewable Energy",
+      "Solar Energy",
+      "Wind Energy",
+      "Energy Systems",
+      "CAD",
+      "AutoCAD",
+      "PV Design",
+      "Energy Modeling",
+      "Project Management",
+      "Electrical Systems",
+      "Grid Integration",
+      "Energy Storage",
+      "Sustainability",
+      "Environmental Impact",
+      "Cost Analysis",
+      "Regulations",
+      "Technical Documentation",
+      "Site Assessment",
+      "Energy Efficiency",
+      "MATLAB",
+      "Engineering Design",
+      "Solar Systems",
+      "Problem Solving",
+      "Data Analysis"
+    ],
+    "knowledge": [
+      "Renewable Energy",
+      "Engineering",
+      "Sustainability",
+      "Energy Systems",
+      "Environmental Science",
+      "Power Systems"
+    ],
+    "abilities": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Innovation",
+      "Technical Skills",
+      "Environmental Awareness"
+    ],
+    "educationPath": "Bachelor's degree in Engineering, Renewable Energy, or related field",
+    "futureDemand": "High",
+    "averageSalary": "$75,000 - $115,000",
+    "workEnvironment": "Office, Field, or Lab",
+    "careerPath": [
+      "Junior Engineer",
+      "Renewable Energy Engineer",
+      "Senior Engineer",
+      "Project Manager",
+      "Engineering Director"
+    ],
+    "relatedCareers": [
+      "Solar Engineer",
+      "Wind Energy Engineer",
+      "Energy Consultant",
+      "Environmental Engineer"
+    ]
+  }
+]
